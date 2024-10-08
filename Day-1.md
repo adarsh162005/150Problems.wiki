@@ -105,3 +105,39 @@ Explanation: 2020 is divisible by 4 but not by 100, or it is divisible by 400, s
         }
     }
 ***
+4. Calculating Armstrong Numbers
+Difficulty: Easy
+Topics: Basic Programming, Number Theory
+Description: Write a program to check if a number is an Armstrong number.
+Example:
+Input: number = 153
+Output: Armstrong Number
+Explanation: 153 is an Armstrong number because 1^3 + 5^3 + 3^3 = 153.
+***
+    #include <iostream>
+    using namespace std;
+
+    int main()
+    {
+        int anum, anum1, digit = 0, sum = 0;
+        cout << "Enter a Number: ";
+        cin >> anum;
+        anum1 = anum;
+
+        while (anum1 != 0)
+        {
+            digit = anum1 % 10;
+            sum = sum + (digit * digit * digit);
+            anum1 = anum1 / 10;
+        }
+
+        if (anum == sum)
+        {
+            cout << "Armstrong Number" << endl;
+        }
+        else
+        {
+            cout << "Not an Armstrong Number" << endl;
+        }
+    }
+***
