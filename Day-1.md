@@ -1,11 +1,11 @@
-1. Determining Even/Odd Numbers  
-Difficulty: Easy  
-Topics: Basic Programming  
-Description: Write a program to check whether a number is even or odd.  
-Example:  
-Input: number = 4  
-Output: Even  
-Explanation: Since 4 is divisible by 2, it is an even number.  
+1. **Determining Even/Odd Numbers**  
+**Difficulty:** Easy  
+**Topics:** Basic Programming  
+**Description:** Write a program to check whether a number is even or odd.  
+**Example:**  
+**Input:** number = 4  
+**Output:** Even  
+**Explanation:** Since 4 is divisible by 2, it is an even number.  
 ***
     #include <iostream>
     using namespace std;
@@ -25,14 +25,14 @@ Explanation: Since 4 is divisible by 2, it is an even number.
         }
     }
 ***
-2. Checking for Prime Numbers  
-Difficulty: Easy  
-Topics: Basic Programming, Number Theory  
-Description: Write a program to determine if a number is prime.  
-Example:  
-Input: number = 7  
-Output: Prime  
-Explanation: 7 has no divisors other than 1 and itself, so it is a prime number.  
+2. **Checking for Prime Numbers**  
+**Difficulty:** Easy  
+**Topics:** Basic Programming, Number Theory  
+**Description:** Write a program to determine if a number is prime.  
+**Example:**  
+**Input:** number = 7  
+**Output:** Prime  
+**Explanation:** 7 has no divisors other than 1 and itself, so it is a prime number.  
 ***
     #include <iostream>
     using namespace std;
@@ -69,14 +69,14 @@ Explanation: 7 has no divisors other than 1 and itself, so it is a prime number.
         }
     }
 ***
-3. Validating Leap Years  
-Difficulty: Easy  
-Topics: Basic Programming, Date Handling  
-Description: Write a program to check if a given year is a leap year.  
-Example:  
-Input: year = 2020  
-Output: Leap Year  
-Explanation: 2020 is divisible by 4 but not by 100, or it is divisible by 400, so it is a leap year.  
+3. **Validating Leap Years**  
+**Difficulty:** Easy  
+**Topics:** Basic Programming, Date Handling  
+**Description:** Write a program to check if a given year is a leap year.  
+**Example:**  
+**Input:** year = 2020  
+**Output:** Leap Year  
+**Explanation:** 2020 is divisible by 4 but not by 100, or it is divisible by 400, so it is a leap year.  
 ***
     #include <iostream>
     using namespace std;
@@ -105,14 +105,14 @@ Explanation: 2020 is divisible by 4 but not by 100, or it is divisible by 400, s
         }
     }
 ***
-4. Calculating Armstrong Numbers  
-Difficulty: Easy  
-Topics: Basic Programming, Number Theory  
-Description: Write a program to check if a number is an Armstrong number.  
-Example:  
-Input: number = 153  
-Output: Armstrong Number  
-Explanation: 153 is an Armstrong number because 1^3 + 5^3 + 3^3 = 153.  
+4. **Calculating Armstrong Numbers**  
+**Difficulty:** Easy  
+**Topics:** Basic Programming, Number Theory  
+**Description:** Write a program to check if a number is an Armstrong number.  
+**Example:**  
+**Input:** number = 153  
+**Output:** Armstrong Number  
+**Explanation:** 153 is an Armstrong number because 1^3 + 5^3 + 3^3 = 153.  
 ***
     #include <iostream>
     using namespace std;
