@@ -1,11 +1,11 @@
-5. Generating the Fibonacci Series  
-Difficulty: Easy  
-Topics: Basic Programming, Sequences  
-Description: Write a program to generate the Fibonacci series up to a given number.  
-Example:  
-Input: limit = 10  
-Output: [0, 1, 1, 2, 3, 5, 8]  
-Explanation: The Fibonacci series up to 10 is generated as [0, 1, 1, 2, 3, 5, 8].  
+5. **Generating the Fibonacci Series**   
+**Difficulty:** Easy  
+**Topics:** Basic Programming, Sequences  
+**Description:** Write a program to generate the Fibonacci series up to a given number.  
+**Example:**  
+**Input:** limit = 10  
+**Output:** [0, 1, 1, 2, 3, 5, 8]  
+**Explanation:** The Fibonacci series up to 10 is generated as [0, 1, 1, 2, 3, 5, 8].  
 *** 
     #include <iostream>
     using namespace std;
@@ -27,14 +27,14 @@ Explanation: The Fibonacci series up to 10 is generated as [0, 1, 1, 2, 3, 5, 8]
         }
     }
 ***
-6. Identifying Palindromes  
-Difficulty: Easy  
-Topics: Basic Programming, String Manipulation  
-Description: Write a program to check if a string or number is a palindrome.  
-Example:  
-Input: string = "radar"  
-Output: Palindrome  
-Explanation: "radar" reads the same backward as forward.  
+6. **Identifying Palindromes**  
+**Difficulty:** Easy  
+**Topics:** Basic Programming, String Manipulation  
+**Description:** Write a program to check if a string or number is a palindrome.  
+**Example:**  
+**Input:** string = "radar"  
+**Output:** Palindrome  
+**Explanation:** "radar" reads the same backward as forward.  
 ***
     #include <iostream>
     #include <cstring>
