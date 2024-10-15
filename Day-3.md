@@ -1,10 +1,10 @@
-7. Crafting Star Patterns  
-Difficulty: Easy  
-Topics: Basic Programming, Patterns  
-Description: Write a program to create different star patterns (e.g., pyramid, diamond).  
-Example:  
-Input: patternType = "pyramid", height = 5  
-Output:  
+7. **Crafting Star Patterns**  
+**Difficulty:** Easy  
+**Topics:** Basic Programming, Patterns  
+**Description:** Write a program to create different star patterns (e.g., pyramid, diamond).  
+**Example:**  
+**Input:** patternType = "pyramid", height = 5  
+**Output:**  
 
            *  
           ***  
@@ -97,14 +97,14 @@ Output:
         }
     }
 ***
-8. Finding the Factorial of a Number  
-Difficulty: Easy  
-Topics: Basic Programming, Mathematical Computations  
-Description: Write a program to compute the factorial of a given number.  
-Example:  
-Input: number = 5  
-Output: 120  
-Explanation: 5! (factorial) is 5 × 4 × 3 × 2 × 1 = 120.  
+8. **Finding the Factorial of a Number**  
+**Difficulty:** Easy  
+**Topics:** Basic Programming, Mathematical Computations  
+**Description:** Write a program to compute the factorial of a given number.  
+**Example:**  
+**Input:** number = 5  
+**Output:** 120  
+**Explanation:** 5! (factorial) is 5 × 4 × 3 × 2 × 1 = 120.  
 ***
     #include <iostream>
     using namespace std;
@@ -131,14 +131,14 @@ Explanation: 5! (factorial) is 5 × 4 × 3 × 2 × 1 = 120.
         cout << "Factorial: " << fact << endl;
     }
 ***
-9. Summing Digits of a Number  
-Difficulty: Easy  
-Topics: Basic Programming, Mathematical Computations  
-Description: Write a program to calculate the sum of digits of a number.  
-Example:  
-Input: number = 1234  
-Output: 10  
-Explanation: The sum of the digits 1 + 2 + 3 + 4 = 10.  
+9. **Summing Digits of a Number**  
+**Difficulty:** Easy  
+**Topics:** Basic Programming, Mathematical Computations  
+**Description:** Write a program to calculate the sum of digits of a number.  
+**Example:**  
+**Input:** number = 1234  
+**Output:** 10  
+**Explanation:** The sum of the digits 1 + 2 + 3 + 4 = 10.  
 ***
     #include <iostream>
     using namespace std;
@@ -159,14 +159,14 @@ Explanation: The sum of the digits 1 + 2 + 3 + 4 = 10.
         cout << "The sum of the digits = " << sum << endl;
     }
 ***
-10. Finding the Greatest Common Divisor (GCD)  
-Difficulty: Easy  
-Topics: Basic Programming, Number Theory  
-Description: Write a program to find the GCD of two numbers.  
-Example:  
-Input: a = 48, b = 18  
-Output: 6  
-Explanation: The GCD of 48 and 18 is 6.  
+10. **Finding the Greatest Common Divisor (GCD)**    
+**Difficulty:** Easy  
+**Topics:** Basic Programming, Number Theory  
+**Description:** Write a program to find the GCD of two numbers.  
+**Example:**  
+**Input:** a = 48, b = 18  
+**Output:** 6  
+**Explanation:** The GCD of 48 and 18 is 6.  
 ***
     #include <iostream>
     using namespace std;
@@ -192,14 +192,14 @@ Explanation: The GCD of 48 and 18 is 6.
         cout << "GCD: " << result << endl;
     }
 ***
-11. Finding the Least Common Multiple (LCM)  
-Difficulty: Easy  
-Topics: Basic Programming, Number Theory  
-Description: Write a program to find the LCM of two numbers.  
-Example:  
-Input: a = 12, b = 15  
-Output: 60  
-Explanation: The LCM of 12 and 15 is 60.  
+11. **Finding the Least Common Multiple (LCM)**  
+**Difficulty:** Easy  
+**Topics:** Basic Programming, Number Theory  
+**Description:** Write a program to find the LCM of two numbers.  
+**Example:**  
+**Input:** a = 12, b = 15  
+**Output:** 60  
+**Explanation:** The LCM of 12 and 15 is 60.  
 ***
     #include <iostream>
     using namespace std;
@@ -230,15 +230,15 @@ Explanation: The LCM of 12 and 15 is 60.
         cout << "LCM of " << x << " and " << y << " is: " << result << endl;
     }
 ***
-12. Counting Vowels and Consonants in a String  
-Difficulty: Easy  
-Topics: Basic Programming, String Manipulation  
-Description: Write a program to count vowels and consonants in a given string.  
-Example:  
-Input: string = "hello world"  
-Output: Vowels: 3, Consonants: 7  
-Explanation: "hello world" contains 3 vowels (e, o, o) and 7 consonants (h, l, l, w, r, l, d)  
-Hint: Use for each loop.  
+12. **Counting Vowels and Consonants in a String**  
+**Difficulty:** Easy  
+**Topics:** Basic Programming, String Manipulation  
+**Description:** Write a program to count vowels and consonants in a given string.  
+**Example:**  
+**Input:** string = "hello world"  
+**Output:** Vowels: 3, Consonants: 7  
+**Explanation:** "hello world" contains 3 vowels (e, o, o) and 7 consonants (h, l, l, w, r, l, d)  
+**Hint:** Use for each loop.  
 ***
     #include <iostream>
     #include <string>
