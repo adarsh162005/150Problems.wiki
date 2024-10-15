@@ -1,11 +1,11 @@
-13. Reversing a String  
-Difficulty: Easy  
-Topics: Basic Programming, String Manipulation  
-Description: Write a program to reverse a given string.  
-Example:  
-Input: string = "programming"  
-Output: "gnimmargorp"  
-Explanation: The reversed string of "programming" is "gnimmargorp".  
+13. **Reversing a String**  
+**Difficulty:** Easy  
+**Topics:** Basic Programming, String Manipulation  
+**Description:** Write a program to reverse a given string.  
+**Example:**  
+**Input:** string = "programming"  
+**Output:** "gnimmargorp"  
+**Explanation:** The reversed string of "programming" is "gnimmargorp".  
 ***
     #include <iostream>
     #include <string>
@@ -31,14 +31,14 @@ Explanation: The reversed string of "programming" is "gnimmargorp".
         cout << "Reversed String: " << reversed_word << endl;
     }
 ***
-14. Finding the Largest and Smallest Numbers in an Array  
-Difficulty: Easy  
-Topics: Basic Programming, Arrays  
-Description: Write a program to find the largest and smallest numbers in an array.  
-Example:  
-Input: array = [4, 7, 1, 8, 5]  
-Output: Largest: 8, Smallest: 1  
-Explanation: The largest number in the array is 8 and the smallest is 1.  
+14. **Finding the Largest and Smallest Numbers in an Array**  
+**Difficulty:** Easy  
+**Topics:** Basic Programming, Arrays  
+**Description:** Write a program to find the largest and smallest numbers in an array.  
+**Example:**  
+**Input:** array = [4, 7, 1, 8, 5]  
+**Output:** Largest: 8, Smallest: 1  
+**Explanation:** The largest number in the array is 8 and the smallest is 1.  
 ***
     #include <iostream>
     using namespace std;
@@ -88,14 +88,14 @@ Explanation: The largest number in the array is 8 and the smallest is 1.
         cout << "The smallest Number in the array is: " << min_value << endl;
     }
 ***
-15. Sorting an Array  
-Difficulty: Easy  
-Topics: Basic Programming, Sorting Algorithms  
-Description: Write a program to sort an array of numbers in ascending order.  
-Example:  
-Input: array = [3, 1, 4, 1, 5, 9]  
-Output: [1, 1, 3, 4, 5, 9]  
-Explanation: The array sorted in ascending order is [1, 1, 3, 4, 5, 9].  
+15. **Sorting an Array**  
+**Difficulty:** Easy  
+**Topics:** Basic Programming, Sorting Algorithms  
+**Description:** Write a program to sort an array of numbers in ascending order.  
+**Example:**  
+**Input:** array = [3, 1, 4, 1, 5, 9]  
+**Output:** [1, 1, 3, 4, 5, 9]  
+**Explanation:** The array sorted in ascending order is [1, 1, 3, 4, 5, 9].  
 ***
     #include <iostream>
     using namespace std;
@@ -136,14 +136,14 @@ Explanation: The array sorted in ascending order is [1, 1, 3, 4, 5, 9].
         }
     }
 ***
-16. Finding the Sum of Elements in an Array  
-Difficulty: Easy  
-Topics: Basic Programming, Arrays  
-Description: Write a program to find the sum of elements in an array.  
-Example:  
-Input: array = [1, 2, 3, 4, 5]  
-Output: 15  
-Explanation: The sum of the elements in the array is 15.  
+16. **Finding the Sum of Elements in an Array**  
+**Difficulty:** Easy  
+**Topics:** Basic Programming, Arrays  
+**Description:** Write a program to find the sum of elements in an array.  
+**Example:**  
+**Input:** array = [1, 2, 3, 4, 5]  
+**Output:** 15  
+**Explanation:** The sum of the elements in the array is 15.  
 ***
     #include <iostream>
     using namespace std;
@@ -174,14 +174,14 @@ Explanation: The sum of the elements in the array is 15.
         cout << "The sum of elements in the array is: " << sum_of_array << endl;
     }
 ***
-17. Checking for Armstrong Numbers in a Range  
-Difficulty: Easy  
-Topics: Basic Programming, Number Theory  
-Description: Write a program to find all Armstrong numbers within a given range.  
-Example:  
-Input: range = [1, 500]  
-Output: [1, 153, 370, 371, 407]  
-Explanation: Armstrong numbers between 1 and 500 are 1, 153, 370, 371, and 407.  
+17. **Checking for Armstrong Numbers in a Range**  
+**Difficulty:** Easy  
+**Topics:** Basic Programming, Number Theory  
+**Description:** Write a program to find all Armstrong numbers within a given range.  
+**Example:**  
+**Input:** range = [1, 500]  
+**Output:** [1, 153, 370, 371, 407]  
+**Explanation:** Armstrong numbers between 1 and 500 are 1, 153, 370, 371, and 407.  
 ***
     #include <iostream>
     #include <cmath>
@@ -229,13 +229,13 @@ Explanation: Armstrong numbers between 1 and 500 are 1, 153, 370, 371, and 407.
         check_armstrong(a, b);
     }
 ***
-18. Generating Multiplication Tables  
-Difficulty: Easy  
-Topics: Basic Programming, Mathematical Computations  
-Description: Write a program to generate multiplication tables for a given number.  
-Example:  
-Input: number = 4  
-Output:  
+18. **Generating Multiplication Tables**  
+**Difficulty:** Easy  
+**Topics:** Basic Programming, Mathematical Computations  
+**Description:** Write a program to generate multiplication tables for a given number.  
+**Example:**  
+**Input:** number = 4  
+**Output:**  
 
 4 x 1 = 4  
 4 x 2 = 8  
