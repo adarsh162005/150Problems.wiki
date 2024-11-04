@@ -1,11 +1,11 @@
-23. Finding the Fibonacci Number at a Specific Position  
-Difficulty: Easy  
-Topics: Basic Programming, Sequences  
-Description: Write a program to find the Fibonacci number at a specific position.  
-Example:  
-Input: position = 5   
-Output: 5  
-Explanation: The Fibonacci number at position 5 is 5 (sequence: 0, 1, 1, 2, 3, 5).  
+23. **Finding the Fibonacci Number at a Specific Position**  
+**Difficulty:** Easy  
+**Topics:** Basic Programming, Sequences  
+**Description:** Write a program to find the Fibonacci number at a specific position.  
+**Example:**  
+**Input:** position = 5   
+**Output:** 5  
+**Explanation:** The Fibonacci number at position 5 is 5 (sequence: 0, 1, 1, 2, 3, 5).  
 ***
     #include <iostream>
     using namespace std;
@@ -42,14 +42,14 @@ Explanation: The Fibonacci number at position 5 is 5 (sequence: 0, 1, 1, 2, 3, 5
         cout << result << endl;
     }
 ***
-24. Printing Prime Numbers Less Than a Given Number  
-Difficulty: Easy  
-Topics: Basic Programming, Number Theory  
-Description: Write a program to print all prime numbers less than a given number.  
-Example:  
-Input: number = 20  
-Output: 2, 3, 5, 7, 11, 13, 17, 19  
-Explanation: The prime numbers less than 20 are 2, 3, 5, 7, 11, 13, 17, and 19.  
+24. **Printing Prime Numbers Less Than a Given Number**  
+**Difficulty:** Easy  
+**Topics:** Basic Programming, Number Theory  
+**Description:** Write a program to print all prime numbers less than a given number.  
+**Example:**  
+**Input:** number = 20  
+**Output:** 2, 3, 5, 7, 11, 13, 17, 19  
+**Explanation:** The prime numbers less than 20 are 2, 3, 5, 7, 11, 13, 17, and 19.  
 ***
     #include <iostream>
     using namespace std;
@@ -94,14 +94,14 @@ Explanation: The prime numbers less than 20 are 2, 3, 5, 7, 11, 13, 17, and 19.
         lessThan_prime(num);
     }
 ***
-25. Finding the Number of Digits in a Number  
-Difficulty: Easy  
-Topics: Basic Programming, Mathematical Computations  
-Description: Write a program to count the number of digits in a given number.  
-Example:  
-Input: number = 12345  
-Output: 5  
-Explanation: The number 12345 has 5 digits.  
+25. **Finding the Number of Digits in a Number**  
+**Difficulty:** Easy  
+**Topics:** Basic Programming, Mathematical Computations  
+**Description:** Write a program to count the number of digits in a given number.  
+**Example:**  
+**Input:** number = 12345  
+**Output:** 5  
+**Explanation:** The number 12345 has 5 digits.  
 ***
     #include <iostream>
     using namespace std;
@@ -130,14 +130,14 @@ Explanation: The number 12345 has 5 digits.
         cout << "No of digits in " << number << " are: " << result << endl;
     }
 ***
-26. Checking if a Number is a Narcissistic Number  
-Difficulty: Easy  
-Topics: Basic Programming, Number Theory  
-Description: Write a program to check if a number is a narcissistic number (where the sum of its digits raised to the power of the number of digits  equals the number itself).  
-Example:  
-Input: number = 153  
-Output: Narcissistic Number  
-Explanation: 153 is a narcissistic number because 1^3 + 5^3 + 3^3 = 153.  
+26. **Checking if a Number is a Narcissistic Number**  
+**Difficulty:** Easy  
+**Topics:** Basic Programming, Number Theory  
+**Description:** Write a program to check if a number is a narcissistic number (where the sum of its digits raised to the power of the number of digits  equals the number itself).  
+**Example:**  
+**Input:** number = 153  
+**Output:** Narcissistic Number  
+**Explanation:** 153 is a narcissistic number because 1^3 + 5^3 + 3^3 = 153.  
 ***
     #include <iostream>
     #include <cmath>
@@ -189,13 +189,13 @@ Explanation: 153 is a narcissistic number because 1^3 + 5^3 + 3^3 = 153.
         }
     }
 ***
-27. Generating a Pattern of Numbers  
-Difficulty: Easy  
-Topics: Basic Programming, Patterns  
-Description: Write a program to generate number patterns (e.g., sequential numbers in a matrix).  
-Example:  
-Input: rows = 3  
-Output:  
+27. **Generating a Pattern of Numbers**  
+**Difficulty:** Easy  
+**Topics:** Basic Programming, Patterns  
+**Description:** Write a program to generate number patterns (e.g., sequential numbers in a matrix).  
+**Example:**  
+**Input:** rows = 3  
+**Output:**  
 
    1    
    2 3    
@@ -227,14 +227,14 @@ Output:
         pattern_rows(rows);
     }
 ***
-28. Finding the Sum of the Digits of the Factorial of a Number  
-Difficulty: Easy  
-Topics: Basic Programming, Mathematical Computations  
-Description: Write a program to find the sum of the digits of the factorial of a given number.  
-Example:  
-Input: number = 4  
-Output: 6  
-Explanation: The factorial of 4 is 24, and the sum of the digits (2 + 4) is 6.  
+28. **Finding the Sum of the Digits of the Factorial of a Number**  
+**Difficulty:** Easy  
+**Topics:** Basic Programming, Mathematical Computations  
+**Description:** Write a program to find the sum of the digits of the factorial of a given number.  
+**Example:**  
+**Input:** number = 4  
+**Output:** 6  
+**Explanation:** The factorial of 4 is 24, and the sum of the digits (2 + 4) is 6.  
 ***
     #include <iostream>
     using namespace std;
