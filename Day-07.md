@@ -1,11 +1,11 @@
-30. Finding Missing Numbers in a Sequence  
-Difficulty: Easy  
-Topics: Basic Programming, Arrays  
-Description: Write a program to find missing numbers in a sequence from 1 to n.  
-Example:  
-Input: sequence = [1, 2, 4, 5]  
-Output: [3]  
-Explanation: The missing number in the sequence from 1 to 5 is 3.  
+30. **Finding Missing Numbers in a Sequence**  
+**Difficulty:** Easy  
+**Topics:** Basic Programming, Arrays  
+**Description:** Write a program to find missing numbers in a sequence from 1 to n.  
+**Example:**  
+**Input:** sequence = [1, 2, 4, 5]  
+**Output:** [3]  
+**Explanation:** The missing number in the sequence from 1 to 5 is 3.  
 ***
     #include <iostream>
     using namespace std;
@@ -51,19 +51,19 @@ Explanation: The missing number in the sequence from 1 to 5 is 3.
         return 0;
     }
 ***
-31. Generating a Pascal’s Triangle  
-Difficulty: Medium  
-Topics: Arrays, Mathematical Computations  
-Description: Write a program to generate Pascal's Triangle up to a given number of rows.  
-Example:  
-Input: rows = 4  
-Output:  
+31. **Generating a Pascal’s Triangle**  
+**Difficulty:** Medium  
+**Topics:** Arrays, Mathematical Computations  
+**Description:** Write a program to generate Pascal's Triangle up to a given number of rows.  
+**Example:**  
+**Input:** rows = 4  
+**Output:**  
 
 1  
 1 1  
 1 2 1  
 1 3 3 1  
-Explanation: Pascal's Triangle with 4 rows is generated.  
+**Explanation:** Pascal's Triangle with 4 rows is generated.  
 ***
     #include <iostream>
     using namespace std;
@@ -92,14 +92,14 @@ Explanation: Pascal's Triangle with 4 rows is generated.
         return 0;
     }
 ***
-32. Finding the Median of an Array  
-Difficulty: Medium  
-Topics: Arrays, Sorting  
-Description: Write a program to find the median of an array of numbers.  
-Example:  
-Input: array = [3, 1, 2, 4, 5]  
-Output: 3  
-Explanation: The median of the sorted array [1, 2, 3, 4, 5] is 3.  
+32. **Finding the Median of an Array**  
+**Difficulty:** Medium  
+**Topics:** Arrays, Sorting  
+**Description:** Write a program to find the median of an array of numbers.  
+**Example:**  
+**Input:** array = [3, 1, 2, 4, 5]  
+**Output:** 3  
+**Explanation:** The median of the sorted array [1, 2, 3, 4, 5] is 3.  
 ***
     #include <iostream>
     using namespace std;
@@ -164,14 +164,14 @@ Explanation: The median of the sorted array [1, 2, 3, 4, 5] is 3.
         return 0;
     }
 ***
-33. Calculating the Power of a Number  
-Difficulty: Easy  
-Topics: Basic Programming, Mathematical Computations  
-Description: Write a program to calculate the power of a number.  
-Example:  
-Input: base = 2, exponent = 3  
-Output: 8  
-Explanation: 2 raised to the power of 3 is 8.  
+33. **Calculating the Power of a Number**  
+**Difficulty:** Easy  
+**Topics:** Basic Programming, Mathematical Computations  
+**Description:** Write a program to calculate the power of a number.  
+**Example:**  
+**Input:** base = 2, exponent = 3  
+**Output:** 8  
+**Explanation:** 2 raised to the power of 3 is 8.  
 ***
     #include <iostream>
     #include <cmath>
@@ -186,14 +186,14 @@ Explanation: 2 raised to the power of 3 is 8.
         cout << base << " to the power of " << exponent << " is: " << pow(base, exponent) << endl;
     }
 ***
-34. Checking for an Anagram  
-Difficulty: Easy  
-Topics: String Manipulation  
-Description: Write a program to check if two strings are anagrams.  
-Example:  
-Input: string1 = "listen", string2 = "silent"  
-Output: True  
-Explanation: "listen" and "silent" are anagrams of each other.  
+34. **Checking for an Anagram**  
+**Difficulty:** Easy  
+**Topics:** String Manipulation  
+**Description:** Write a program to check if two strings are anagrams.  
+**Example:**  
+**Input:** string1 = "listen", string2 = "silent"  
+**Output:** True  
+**Explanation:** "listen" and "silent" are anagrams of each other.  
 ***
     #include <iostream>
     #include <cstring>
