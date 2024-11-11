@@ -1,3 +1,3 @@
-Sprint 1 consists of 50 coding exercise.  
+Sprint 1 consists of 50 coding exercise. 
 
-                                                      Enjoy coding:)
+[Day 1:](https://github.com/adarsh162005/150Problems/wiki/Sprint-1.01)
